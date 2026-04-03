@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexto - File d'attente en direct</title>
+<link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="12" y1="8" x2="12" y2="16"></line><line x1="8" y1="12" x2="16" y2="12"></line></svg>
+                Nexto
+            </a>
+            <nav class="nav-links">
+                <a href="Prendre ticket.html">Prendre ticket</a>
+                <a href="File d'attente.html">File d'attente</a>
+                <a href="ticket.html">Mon ticket</a>
+                <a href="admin.html">Admin</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container queue-page">
+        <h1 class="text-center queue-title">File d'attente en direct</h1>
+
+        <div class="estimate-banner">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            Temps d'attente moyen estimé : 12 minutes
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>N° Ticket</th>
+                        <th>Service demandé</th>
+                        <th>Guichet</th>
+                        <th>Statut</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="big-num">A23</td>
+                        <td>Passeport / CNI</td>
+                        <td><strong>02</strong></td>
+                        <td><span class="badge badge-purple">En cours</span></td>
+                    </tr>
+                    <tr>
+                        <td class="big-num">B11</td>
+                        <td>État Civil</td>
+                        <td><strong>03</strong></td>
+                        <td><span class="badge badge-purple">En cours</span></td>
+                    </tr>
+                    <tr>
+                        <td class="big-num">B12</td>
+                        <td>État Civil</td>
+                        <td>-</td>
+                        <td><span class="badge badge-outline">En attente (Vous)</span></td>
+                    </tr>
+                    <tr>
+                        <td class="big-num">A24</td>
+                        <td>Passeport / CNI</td>
+                        <td>-</td>
+                        <td><span class="badge badge-outline">En attente</span></td>
+                    </tr>
+                    <tr class="finished-row">
+                        <td class="big-num">A22</td>
+                        <td>Passeport / CNI</td>
+                        <td>02</td>
+                        <td><span class="badge badge-gray">Terminé</span></td>
+                    </tr>
+
+                    <tr class="finished-row">
+                        <td class="big-num">A23</td>
+                        <td>La bank</td>
+                        <td>02</td>
+                        <td><span class="badge badge-gray">En cours</span></td>
+                    </tr>
+
+                      <tr class="finished-row">
+                        <td class="big-num">A24</td>
+                        <td>service banciaire</td>
+                        <td>09</td>
+                        <td><span class="badge badge-gray">En cours</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+</body>
+</html>

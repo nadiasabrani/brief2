@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexto - Admin Panel</title>
+<link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="12" y1="8" x2="12" y2="16"></line><line x1="8" y1="12" x2="16" y2="12"></line></svg>
+                Nexto
+            </a>
+            <nav class="nav-links">
+                <a href="Prendre ticket.html">Prendre ticket</a>
+                <a href="File d'attente.html">File d'attente</a>
+                <a href="ticket.html">Mon ticket</a>
+            </nav>
+            <div class="agent-info">Agent : Guichet 03</div>
+        </div>
+    </header>
+
+    <main class="container admin-layout">
+        <div>
+            <div class="admin-card mb-2">
+                <div class="card-header">Contrôle du Guichet</div>
+                
+                <div class="current-display">
+                    <div class="display-box">
+                        <div class="meta-label">TICKET ACTUEL</div>
+                        <div class="display-value">S18</div>
+                    </div>
+                    <div class="display-box">
+                        <div class="meta-label">TEMPS ÉCOULÉ</div>
+                        <div class="display-value display-value-time">23:12</div>
+                    </div>
+                </div>
+
+                <div class="admin-actions">
+                    <button class="btn btn-black btn-full btn-large">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                        Appeler suivant (S19)
+                    </button>
+                    <div class="button-group">
+                        <button class="btn btn-outline btn-flex">Absent / Passer</button>
+                        <button class="btn btn-outline btn-flex">Terminer le ticket</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="admin-card">
+                <div class="card-header">Historique Récent</div>
+                <table class="history-table">
+                    <tr><th>Numéro</th><th>Heure</th><th>Statut</th></tr>
+                    <tr><td><strong>S10</strong></td><td>12:15</td><td><span class="badge badge-gray">Terminé</span></td></tr>
+                    <tr><td><strong>S09</strong></td><td>12:02</td><td><span class="badge badge-gray">Terminé</span></td></tr>
+                </table>
+            </div>
+        </div>
+
+        <div>
+            <div class="admin-card admin-card-full">
+<div class="card-header card-header-flex">
+    <span>File d'attente (État Civil)</span>
+    <span class="badge badge-purple">4 en attente</span>
+</div>
+                
+                <div class="queue-item queue-item-next">
+                    <div>
+                        <div class="queue-number">S19</div>
+                        <div class="queue-wait-time">Attente: 15 min</div>
+                    </div>
+                    <span class="badge badge-black">Prochain</span>
+                </div>
+                
+                <div class="queue-item">
+                    <div>
+                        <div class="queue-number">S20</div>
+                        <div class="queue-wait-time">Attente: 20 min</div>
+                    </div>
+                </div>
+
+                <div class="queue-item">
+                    <div>
+                        <div class="queue-number">S21</div>
+                        <div class="queue-wait-time">Attente: 30 min</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
